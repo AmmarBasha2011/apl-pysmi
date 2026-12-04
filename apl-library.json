@@ -1,0 +1,20 @@
+{
+  "name": "pysmi",
+  "package": "pysmi",
+  "version": "1.0.0",
+  "title": "مكتبة pysmi — مكتبة pysmi للغة APL للغة APL",
+  "description": "مكتبة pysmi للغة APL. كلمات عربية للغة APL تلف حزمة pysmi.",
+  "entry": "pysmi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pysmi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pysmi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pysmi"
+}

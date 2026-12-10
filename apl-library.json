@@ -3,7 +3,7 @@
  "package": "pysmi",
  "version": "1.0.0",
  "title": "مكتبة pysmi للغة APL",
- "description": "مكتبة pysmi للغة APL. كلمات عربية للغة APL تلف حزمة pysmi.",
+ "description": "تحليل تعريفات SNMP وتحويلها بأسماء عربية: القواعد والمولّدات.",
  "entry": "pysmi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
